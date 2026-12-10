@@ -1,5 +1,8 @@
 # Next Release
-## Change
+## 0.2.0
+# New
+- SizeUdonSharpBehavior putting up the bases of shared logic between my Size Scripts.
+# Change
 - Improved default toggle layout.
 
 # 0.1.3
