@@ -3,6 +3,7 @@
 ## 0.2.1
 ### New
 - Base material for test scenes
+- Automated release pipeline
 
 ## 0.2.0
 ### New
