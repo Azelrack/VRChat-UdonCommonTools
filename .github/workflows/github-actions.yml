@@ -23,15 +23,11 @@ jobs:
       shell: bash
 
     - name: Extract release notes
-      id: extract-release-notes
-      uses: ffurrer2/extract-release-notes@v3
-      with:
-        changelog_file: CHANGELOG.md
-        prerelease: true
+      run: perl -0777 -ne 'print $1 if /^## [^\n]*\n(.*?)(?=^## |\z)/ms' CHANGELOG.md > "$RUNNER_TEMP/release_note.md"
 
     - name: Upload Release
       uses: ncipollo/release-action@v1.12.0
       with:
         artifacts: "${{ github.event.repository.name }}-${{ github.ref_name }}.zip"
         token: ${{ secrets.GITHUB_TOKEN }}
-        body: '${{ steps.extract-release-notes.outputs.release_notes }}'
+        bodyFile: ${{ runner.temp }}/release_note.md
