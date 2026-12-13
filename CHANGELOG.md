@@ -1,24 +1,29 @@
-# Next Release
+# Changelog
+
+## 0.2.1
+### New
+- Base material for test scenes
+
 ## 0.2.0
-# New
+### New
 - SizeUdonSharpBehavior putting up the bases of shared logic between my Size Scripts.
-# Change
+### Change
 - Improved default toggle layout.
 
-# 0.1.3
-## Change
+## 0.1.3
+### Change
 - Logic cleanup.
 
-# 0.1.2
-## Fix
+## 0.1.2
+### Fix
 - Would reset to defaut config whenever a player logs in.
 - Persistence was not saved.
 
-# 0.1.1
-## Fix
+## 0.1.1
+### Fix
 - Missing assembly.
 
-# 0.1.0
-## New
+## 0.1.0
+### New
 - Added simple toggle script and prefab, with basic UI animation and persistence.
 - Added default local toggle pannel.
