@@ -1,9 +1,14 @@
 # Changelog
 
+## 0.2.2
+### New
+- Added VRC recommended materials to UI.
+- OnFirstPlayerConnected check for SizeUdonSharpBehaviour.
+
 ## 0.2.1
 ### New
-- Base material for test scenes
-- Automated release pipeline
+- Base material for test scenes.
+- Automated release pipeline.
 
 ## 0.2.0
 ### New
