@@ -31,7 +31,7 @@ namespace Azelrack.CommonTools
         public override void OnPlayerJoined(VRCPlayerApi player)
         {
             base.OnPlayerJoined(player);
-            if (!Utilities.IsValid(player) || !!Networking.IsOwner(gameObject))
+            if (!Utilities.IsValid(player) || !Networking.IsOwner(gameObject))
                 return;
             OnFirstPlayerConnected(player);
         }
